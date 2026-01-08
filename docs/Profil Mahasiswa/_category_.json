@@ -1,0 +1,9 @@
+{
+  "label": "Profil Mahasiswa",
+  "position": 7,
+  "link": {
+   "type": "generated-index",
+    "title": "Profil Mahasiswa",
+    "description": "Dokumentasi mengenai profil mahasiswa dari proyek ini."
+  }  
+}     

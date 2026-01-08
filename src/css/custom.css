@@ -1,0 +1,108 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+[data-theme='dark'] {
+  --ifm-color-primary: #82B1FF;
+  --ifm-color-primary-dark: #6CA0FF;
+  --ifm-color-primary-darker: #448AFF;
+  --ifm-color-primary-darkest: #2979FF;
+  --ifm-color-primary-light: #9EC2FF;
+  --ifm-color-primary-lighter: #B3CCFF;
+  --ifm-color-primary-lightest: #E3F2FD;
+
+  --ifm-background-color: #0F172A;
+  --ifm-navbar-background-color: #020617;
+  --ifm-footer-background-color: #020617;
+
+  --ifm-font-color-base: #E5E7EB;
+  --ifm-font-color-secondary: #9CA3AF;
+
+  --docusaurus-highlighted-code-line-bg: rgba(68, 138, 255, 0.25);
+}
+
+/* ===== FOOTER MODERN ===== */
+.footer {
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #e5e7eb;
+  padding: 4rem 0 2rem;
+  font-size: 0.95rem;
+}
+
+/* Container footer */
+.footer__container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 1.5rem;
+}
+
+/* Title */
+.footer__title {
+  color: #ffffff;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* Links */
+.footer__link-item {
+  color: #cbd5f5;
+  transition: all 0.3s ease;
+}
+
+.footer__link-item:hover {
+  color: #60a5fa;
+  text-decoration: none;
+  transform: translateX(3px);
+}
+
+/* Logo */
+.footer__logo {
+  max-width: 120px;
+  margin-bottom: 1rem;
+}
+
+/* Bottom copyright */
+.footer__bottom {
+  margin-top: 3rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 1.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+/* Root layout */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+/* Wrapper utama Docusaurus */
+#__docusaurus {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Area konten halaman */
+.main-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+.footer {
+  margin-top: auto;
+  z-index: 1;
+}
+.heroBanner {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat; 
+}

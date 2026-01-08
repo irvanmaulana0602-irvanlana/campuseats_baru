@@ -1,0 +1,9 @@
+{
+  "label": "Beranda",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "title": "Beranda",
+    "description": "Beranda dari dokumentasi proyek ini."
+  }  
+}     

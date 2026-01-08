@@ -1,0 +1,66 @@
+.heroBanner {
+  background-image: url('/img/images.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* overlay biar teks tetap jelas */
+  position: relative;
+  padding: 6rem 0;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.heroBanner::before {
+  pointer-events: none;
+  z-index: 1;
+}
+
+.heroBanner > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.heroBanner {
+  background-attachment: fixed;
+}
+
+
+.titleWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+}
+
+.subtitle {
+  font-size: 1.4rem;
+  margin-top: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+}
+
+.primaryButton {
+  background-color: #FFFFFF;
+  color: #448AFF;
+  font-weight: 600;
+  border: none;
+}
+
+.primaryButton:hover {
+  background-color: #E3F2FD;
+  color: #2962FF;
+}
+
